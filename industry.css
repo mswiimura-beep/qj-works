@@ -1,0 +1,34 @@
+/* AI industry pages and the homepage directory. */
+.industryPage .industryHero { min-height: 0; }
+.industryPage .industryHero .heroInner { padding: clamp(56px, 9vw, 120px) 0; }
+.industryPage .industryHero h1 { max-width: 17em; font-size: clamp(32px, 5.5vw, 64px); overflow-wrap: anywhere; }
+.industryPage .industryHero .lead { max-width: 46em; }
+.industryPage section[id], .industryDirectory { scroll-margin-top: 125px; }
+.industryGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 1120px; margin-inline: auto; }
+.industryTile, .industryExample { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: clamp(18px, 3vw, 30px); border: 1px solid var(--border-subtle); background: var(--background); color: var(--text); overflow-wrap: anywhere; }
+.industryTile { text-decoration: none; }
+.industryTile:hover, .industryTile:focus-visible { border-color: var(--stone); }
+.industryTile strong, .industryExample h3 { color: var(--text); font-size: 19px; line-height: 1.45; margin: 0; }
+.industryTile span, .industryExample p { font-size: 15px; line-height: 1.7; margin: 0; }
+.industryTile .industryLinkLabel { margin-top: auto; text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+.industryRelated { display: flex; flex-wrap: wrap; gap: 12px 22px; list-style: none; margin: 0; padding: 0; }
+.industryRelated a { display: inline-block; padding-block: 7px; }
+.industryPage .contactForm .emailLink { overflow-wrap: anywhere; }
+@media (max-width: 880px) {
+ .industryGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .industryPage section[id], .industryDirectory { scroll-margin-top: 160px; }
+}
+@media (max-width: 560px) {
+ .industryGrid { grid-template-columns: minmax(0, 1fr); }
+ .industryPage section[id], .industryDirectory { scroll-margin-top: 175px; }
+}
+
+.industryExample ul { margin: 0; padding-inline-start: 1.25em; font-size: 15px; line-height: 1.7; }
+.industryExample li + li { margin-top: 8px; }
+
+.industryTile .industryScenario { color: var(--text); }
+.industryTile .industryTrialLabel { padding: 2px 7px; border: 1px solid var(--border-medium); border-radius: 3px; font-size: 12px; font-weight: 700; }
+.industryTile .industryMetric { font-size: clamp(18px, 2.1vw, 23px); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.industryCaseDetail { margin: 28px auto 0; }
+.industryCaseDetail h3 { font-size: 20px; margin: 0 0 8px; }
